@@ -26,3 +26,4 @@ jobs:
       signing: skip
       allow_syft_fallback: true
       allow_nothing_audited: true
+      build_command: 'npm install --package-lock-only --ignore-scripts --no-audit --no-fund'
